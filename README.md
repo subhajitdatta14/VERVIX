@@ -1,6 +1,3 @@
-<div align="center">
-
-<img src="./public/vervix-logo.svg" alt="VERVIX Logo" width="84" />
 
 # V E R V I X
 
@@ -108,27 +105,6 @@ VERVIX/
 │           ├── WordHunterGame.tsx
 │           └── WordShuffleGame.tsx
 └── package.json
-Getting Started
-Bash
-# 1. Clone the repository
-git clone https://github.com/subhajitdatta14/VERVIX.git
-cd VERVIX
-
-# 2. Install dependencies
-npm install
-
-# 3. Run in development mode
-npm run dev
-
-# 4. Build for production
-npm run build
-<div align="center">
-VERVIX — The Art of Word Play
-Created by Subhajit Datta · 14th December 2026
-</div>
-```
-Add the V Logo File for GitHub (public/vervix-logo.svg)
-Save this snippet as public/vervix-logo.svg in your repository so the V logo displays cleanly at the top of your README:
 Xml
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 36" fill="none">
   <path d="M3 2H11.5L22 25.5L17.8 34H15.2L3 2Z" fill="#7540D9"/>
