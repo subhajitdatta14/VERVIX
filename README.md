@@ -1,3 +1,5 @@
+<div align="center">
+
 
 # V E R V I X
 
@@ -105,9 +107,3 @@ VERVIX/
 │           ├── WordHunterGame.tsx
 │           └── WordShuffleGame.tsx
 └── package.json
-Xml
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 36" fill="none">
-  <path d="M3 2H11.5L22 25.5L17.8 34H15.2L3 2Z" fill="#7540D9"/>
-  <path d="M17.8 34L22 25.5L26.8 14.5H35.3L26.2 34H17.8Z" fill="#5B28B8"/>
-  <path d="M27.9 12L32.5 2H41L36.4 12H27.9Z" fill="#A78BFA"/>
-</svg>
