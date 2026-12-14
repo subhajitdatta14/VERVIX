@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>VERVIX — The Art of Word Play</title>
+    <meta name="description" content="VERVIX — The Art of Word Play. A minimalist word puzzle collection featuring Word Quest, Word Hunter, and Word Shuffle." />
+    <meta property="og:title" content="VERVIX — The Art of Word Play" />
+    <meta property="og:description" content="A minimalist word puzzle collection featuring Word Quest, Word Hunter, and Word Shuffle." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('vervix_theme');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else if (!saved && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F7F6FC] text-[#171429] dark:bg-[#111019] dark:text-[#F5F4FA] antialiased selection:bg-[#7540D9]/25">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

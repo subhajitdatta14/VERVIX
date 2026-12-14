@@ -1,0 +1,6 @@
+{
+  "name": "VERVIX",
+  "description": "VERVIX — The Art of Word Play. A minimalist word puzzle collection featuring Word Quest, Word Hunter, and Word Shuffle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
